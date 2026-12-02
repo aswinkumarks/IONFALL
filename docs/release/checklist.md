@@ -44,7 +44,7 @@ Status as of 2026-10-23. ✅ done · ⏳ in progress · 👤 needs the owner
 2. **Privacy policy:** fill in publisher and contact in
    `docs/release/privacy-policy.md`; it can then go on the public GitHub Pages site.
 3. **Epic terms** and a **name check** for "IONFALL".
-4. **Play Console:** create the app (`io.github.aswinkumarks.ionfall`),
+4. **Play Console:** create the app (`io.github.lunavael_studios.ionfall`),
    upload an AAB to **closed testing** (builds are APK only: set the
    Android preset's export format back to AAB for Play), fill in the
    listing (`store-listing.md`, `art/`), Data Safety (`data-safety.md`),

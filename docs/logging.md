@@ -20,7 +20,7 @@ subsystem and the message.
 | Linux | `~/.local/share/godot/app_userdata/IONFALL/logs/` |
 | Windows | `%APPDATA%\Godot\app_userdata\IONFALL\logs\` |
 | macOS | `~/Library/Application Support/Godot/app_userdata/IONFALL/logs/` |
-| Android | `Android/data/io.github.aswinkumarks.ionfall/files/logs/` (USB file transfer, or `adb pull /storage/emulated/0/Android/data/io.github.aswinkumarks.ionfall/files/logs`) |
+| Android | `Android/data/io.github.lunavael_studios.ionfall/files/logs/` (USB file transfer, or `adb pull /storage/emulated/0/Android/data/io.github.lunavael_studios.ionfall/files/logs`) |
 
 There are two more ways to get them:
 

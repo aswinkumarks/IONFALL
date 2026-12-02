@@ -15,7 +15,7 @@ realtime character shadows, render scale 0.75), runners moving through every
 clip, 2 s warm-up and then 10 s measured. Run it with the "Rig bench" button,
 `--lighting-test --rig-bench` on desktop, or on Android (debug build):
 
-    adb shell "run-as io.github.aswinkumarks.ionfall sh -c 'echo --lighting-test --rig-bench > files/launch_args.txt'"
+    adb shell "run-as io.github.lunavael_studios.ionfall sh -c 'echo --lighting-test --rig-bench > files/launch_args.txt'"
 
 Mi 11X (Adreno 650, Vulkan Mobile), thermal status 0, two runs:
 

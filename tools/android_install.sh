@@ -41,5 +41,5 @@ echo "Installing on $DEVICE"
 
 echo "Approve the install prompt on the phone if one appears."
 adb -s "$DEVICE" install -r "$APK"
-adb -s "$DEVICE" shell am start -n io.github.aswinkumarks.ionfall/com.godot.game.GodotAppLauncher >/dev/null
+adb -s "$DEVICE" shell am start -n io.github.lunavael_studios.ionfall/com.godot.game.GodotAppLauncher >/dev/null
 echo "Installed and launched."
