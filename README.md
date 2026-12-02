@@ -5,8 +5,7 @@ or play with friends over the local network or the internet. Phones and PCs play
 
 **▶ [Play in your browser](https://lunavael-studios.github.io/IONFALL/play/)** (single player, no install) ·
 [Website](https://lunavael-studios.github.io/IONFALL/) ·
-**[Download the latest release](https://github.com/Lunavael-Studios/IONFALL/releases/latest)** ·
-[Roadmap](https://github.com/users/aswinkumarks/projects/5)
+**[Download the latest release](https://github.com/Lunavael-Studios/IONFALL/releases/latest)**
 
 ![A match on Meridian Station](docs/media/match.jpg)
 
@@ -97,8 +96,7 @@ Keys can be remapped in **Settings → Keys**, and the touch layout can be rearr
 ## Status
 
 **v0.9** is a public preview. **v1.0** comes next, with a Google Play release; what's left is
-tracked on the [roadmap board](https://github.com/users/aswinkumarks/projects/5) and in the
-[issues](https://github.com/Lunavael-Studios/IONFALL/issues). The design and milestones are in
+tracked in the [issues](https://github.com/Lunavael-Studios/IONFALL/issues). The design and milestones are in
 [PLAN.md](PLAN.md), and the v1.0 checklist is in
 [docs/release/checklist.md](docs/release/checklist.md).
 
