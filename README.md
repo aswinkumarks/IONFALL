@@ -3,9 +3,9 @@
 A fast sci-fi arena shooter for **Android, Windows, Linux and the web**. Fight bots on your own,
 or play with friends over the local network or the internet. Phones and PCs play in the same match.
 
-**▶ [Play in your browser](https://aswinkumarks.github.io/IONFALL/play/)** (single player, no install) ·
-[Website](https://aswinkumarks.github.io/IONFALL/) ·
-**[Download the latest release](https://github.com/aswinkumarks/IONFALL/releases/latest)** ·
+**▶ [Play in your browser](https://lunavael-studios.github.io/IONFALL/play/)** (single player, no install) ·
+[Website](https://lunavael-studios.github.io/IONFALL/) ·
+**[Download the latest release](https://github.com/Lunavael-Studios/IONFALL/releases/latest)** ·
 [Roadmap](https://github.com/users/aswinkumarks/projects/5)
 
 ![A match on Meridian Station](docs/media/match.jpg)
@@ -23,10 +23,10 @@ or play with friends over the local network or the internet. Phones and PCs play
 
 | Platform | How |
 |---|---|
-| **Web browser** | Open **https://aswinkumarks.github.io/IONFALL/play/**, click **Single Player → Start**, then click into the game to aim with the mouse. Desktop Chrome, Edge or Firefox recommended. |
-| **Windows 10/11** (64-bit) | From the [latest release](https://github.com/aswinkumarks/IONFALL/releases/latest), download `ionfall-<version>-windows.zip`, unzip, run `IONFALL.exe`. The build isn't code-signed, so SmartScreen may warn: **More info → Run anyway**. |
-| **Linux** (x86_64) | From the [latest release](https://github.com/aswinkumarks/IONFALL/releases/latest), download `ionfall-<version>-linux.zip`, unzip, run `./ionfall.x86_64`. |
-| **Android 10+** (64-bit) | On the phone, download `ionfall-<version>-android-arm64.apk` from the [latest release](https://github.com/aswinkumarks/IONFALL/releases/latest) and open it (allow installs from your browser or file manager). A Google Play release is coming with v1.0. |
+| **Web browser** | Open **https://lunavael-studios.github.io/IONFALL/play/**, click **Single Player → Start**, then click into the game to aim with the mouse. Desktop Chrome, Edge or Firefox recommended. |
+| **Windows 10/11** (64-bit) | From the [latest release](https://github.com/Lunavael-Studios/IONFALL/releases/latest), download `ionfall-<version>-windows.zip`, unzip, run `IONFALL.exe`. The build isn't code-signed, so SmartScreen may warn: **More info → Run anyway**. |
+| **Linux** (x86_64) | From the [latest release](https://github.com/Lunavael-Studios/IONFALL/releases/latest), download `ionfall-<version>-linux.zip`, unzip, run `./ionfall.x86_64`. |
+| **Android 10+** (64-bit) | On the phone, download `ionfall-<version>-android-arm64.apk` from the [latest release](https://github.com/Lunavael-Studios/IONFALL/releases/latest) and open it (allow installs from your browser or file manager). A Google Play release is coming with v1.0. |
 
 Checksums are in each release's `SHA256SUMS`.
 Everyone in a match needs the same version, and you only download once: at
@@ -98,7 +98,7 @@ Keys can be remapped in **Settings → Keys**, and the touch layout can be rearr
 
 **v0.9** is a public preview. **v1.0** comes next, with a Google Play release; what's left is
 tracked on the [roadmap board](https://github.com/users/aswinkumarks/projects/5) and in the
-[issues](https://github.com/aswinkumarks/IONFALL/issues). The design and milestones are in
+[issues](https://github.com/Lunavael-Studios/IONFALL/issues). The design and milestones are in
 [PLAN.md](PLAN.md), and the v1.0 checklist is in
 [docs/release/checklist.md](docs/release/checklist.md).
 
@@ -110,7 +110,7 @@ Large binary assets are stored with Git LFS, so install it before cloning:
 
 ```bash
 git lfs install
-git clone https://github.com/aswinkumarks/IONFALL.git
+git clone https://github.com/Lunavael-Studios/IONFALL.git
 cd IONFALL
 godot --headless --import                                                # import assets
 godot --headless -s addons/gut/gut_cmdln.gd -gconfig=.gutconfig.json      # run the tests

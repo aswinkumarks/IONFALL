@@ -66,7 +66,7 @@ const CREDITS := [
 	["ABOUT_CREDIT_ENGINE", "Godot Engine contributors (godotengine.org)", "MIT"],
 	["ABOUT_CREDIT_ONLINE", "Epic Online Services (Epic Games); EOSG plugin by Delano Lourenco", "EOS SDK License, MIT"],
 ]
-const REPO_URL := "https://github.com/aswinkumarks/IONFALL"
+const REPO_URL := "https://github.com/Lunavael-Studios/IONFALL"
 const REMAPPABLE := ["move_forward", "move_back", "move_left", "move_right", "jump", "sprint", "crouch", "reload",
 		"switch_weapon", "weapon_1", "weapon_2", "grenade", "melee", "interact", "scoreboard"]
 

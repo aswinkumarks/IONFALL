@@ -737,7 +737,7 @@ Each milestone has exit criteria. **No durations are estimated until M1 is compl
 | Engine | Godot 4.7.2-stable (upgrade policy §3.18) |
 | Test devices | Use the 1–2 devices on hand for now (Mi 11X + dev PC). Min-spec phone and iGPU laptop are needed before the public Play release (M6) |
 | Application ID | `io.github.aswinkumarks.ionfall` |
-| Repository / CI | https://github.com/aswinkumarks/IONFALL (GitHub Actions for CI and export builds) |
+| Repository / CI | https://github.com/Lunavael-Studios/IONFALL (GitHub Actions for CI and export builds) |
 | Visual identity | Approved: white/gray station panels, ion-cyan accents, teams cyan vs orange + shape markers; logo = falling ion streak |
 | Web support | Post-v1.0 web client; architecture kept feasible (§3.20) |
 
