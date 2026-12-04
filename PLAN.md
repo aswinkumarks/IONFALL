@@ -548,7 +548,7 @@ The Mi 11X at lower render scale only tests **scalable GPU settings**. It doesn'
   2. **ZIP alignment**: generate the device APKs from the AAB with `bundletool build-apks`, then check each with `zipalign -c -P 16 -v 4 <apk>`
   3. **Runtime**: install and run on a 16 KB-page environment (Android 15+ 16 KB emulator image with the x86_64 test build, or a real 16 KB-capable device)
 - **Target SDK**: whatever Play requires at submission time (reported as API 36+ for new apps/updates as of Oct 2026; *re-verify at submission*)
-- **Application ID: `io.github.aswinkumarks.ionfall`** (fixed; it can never change after the first Play upload). Name/trademark clearance for "IONFALL" happens **before** final logo/store art
+- **Application ID: `io.github.lunavael_studios.ionfall`** (fixed; it can never change after the first Play upload). Name/trademark clearance for "IONFALL" happens **before** final logo/store art
 - **Signing**: an **upload key** (ours) plus the **Play App Signing** key (Google's). The upload key and its passwords go in a password manager **plus** an encrypted offline backup in a second location, never in the repo. CI uses secrets only for release builds. One named owner holds the developer account credentials
 - **Play checklist (before the first test release, M6)**:
   - Current target-SDK policy met
@@ -736,8 +736,8 @@ Each milestone has exit criteria. **No durations are estimated until M1 is compl
 |---|---|
 | Engine | Godot 4.7.2-stable (upgrade policy §3.18) |
 | Test devices | Use the 1–2 devices on hand for now (Mi 11X + dev PC). Min-spec phone and iGPU laptop are needed before the public Play release (M6) |
-| Application ID | `io.github.aswinkumarks.ionfall` |
-| Repository / CI | https://github.com/aswinkumarks/IONFALL (GitHub Actions for CI and export builds) |
+| Application ID | `io.github.lunavael_studios.ionfall` |
+| Repository / CI | GitHub, with GitHub Actions for CI and export builds |
 | Visual identity | Approved: white/gray station panels, ion-cyan accents, teams cyan vs orange + shape markers; logo = falling ion streak |
 | Web support | Post-v1.0 web client; architecture kept feasible (§3.20) |
 

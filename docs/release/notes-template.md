@@ -3,8 +3,6 @@ IONFALL {{VERSION}}: a sci-fi arena shooter for Android, Linux, Windows and the 
 ## What's new
 <!-- Write the highlights here before publishing the draft; GitHub's list of merged pull requests follows below. -->
 
-**Play in your browser:** https://aswinkumarks.github.io/IONFALL/play/
-
 ## Downloads
 | File | For |
 |---|---|
